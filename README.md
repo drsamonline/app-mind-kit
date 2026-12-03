@@ -1,5 +1,11 @@
 # Mind Kit
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-mind-kit — A worry window and a sleep ledger — set a worry aside until its time, and keep the arithmetic of your nights. No advice, no diagnosis." width="100%">
+</p>
+<!-- visual:end -->
+
 Set it aside until its window, and keep the times. **It does not solve the worry, judge the night, or
 diagnose anything.**
 
