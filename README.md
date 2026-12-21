@@ -89,6 +89,12 @@ node tests/ui-tests.js        # the page in jsdom — 30 assertions (needs the d
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+98 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026, **all red**: a worry returning before its window (2 failures),
 a worry parked with no time (1), efficiency counting time in bed as asleep (2), an unreadable store
 starting empty (4), the pattern claiming a cause (1), and the app setting a sleep schedule (1).
